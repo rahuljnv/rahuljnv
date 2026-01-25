@@ -4,7 +4,7 @@
 
 **Building scalable intelligence systems where reliability meets machine learning.**
 
-[![Profile views](https://komarev.com/ghpvc/?username=mrahul12&color=blue)](https://github.com/rahuljnv)
+[![Profile views](https://komarev.com/ghpvc/?username=rahuljnv&color=blue)](https://github.com/rahuljnv)
 
 </div>
 
