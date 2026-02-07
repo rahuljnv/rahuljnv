@@ -1,8 +1,8 @@
 <div align="center">
 
-# Senior Software Engineer — Applied AI & Distributed Systems
+# Senior AI Solutions Architect | Engineering Strategy & Tradeoffs
 
-**Building scalable intelligence systems where reliability meets machine learning.**
+**Architecting High-Scale Intelligence Systems, Where Reliability Meets ROI.**
 
 [![Profile views](https://komarev.com/ghpvc/?username=rahuljnv&color=blue)](https://github.com/rahuljnv)
 
@@ -10,33 +10,36 @@
 
 ---
 
-### What I Do
-I design and ship **high-throughput backend systems** with **AI-driven intelligence layers** for real-world operational problems.
-
-Currently at **Mozaiq.ai**, working on **AI-powered observability, document intelligence, and intelligence api automation systems**
+## What I Do
+I don't just **call tools** or write **AI wrappers**; I build sustainable systems by solving for the *Why* before the *How*, ensuring every line of code serves a long-term business objective.
 
 ---
 
-### Core Expertise
-- **Backend & Distributed Systems**  
-  Python (Django, FastAPI), Celery, RabbitMQ, Redis, Event-Driven Architectures
+## Expertise
 
-- **Applied Machine Learning**  
-  Forecasting, Classification, Risk Scoring, Model Lifecycle (MLflow)
+* **Production-Grade Generative AI & Orchestration**
+  - Architecting advanced **RAG pipelines** and **Agentic Workflows** using **CrewAI** and **LangChain** for autonomous task execution.
+  - Implementing **Model Context Protocol (MCP)** and multi-modal LLM integration via **Amazon Bedrock**.
+ 
+* **Applied ML & Deep Learning Foundations**
+  - End-to-end implementation of **Predictive Systems** (Forecasting, Risk Scoring) built on solid **NLP** and **Deep Learning** foundations.
+  - Expert in the **Model Lifecycle (MLflow)**, from **PyTorch** experimentation to robust production monitoring and ROI tracking.
 
-- **Generative AI Systems**  
-  RAG pipelines, Prompt Engineering, Transformers, Amazon Bedrock
-
-- **Infrastructure & Data**  
-  AWS (S3, SQS), PostgreSQL, Elasticsearch, Docker
+* **Core Systems & Distributed Architecture**
+  - Designing high-concurrency backends using **Python (FastAPI, Django)** and **Event-Driven Architectures**.
+  - Orchestrating complex asynchronous workflows with **Celery, RabbitMQ, and Redis** for resilient, distributed processing.
+ 
+* **Cloud Infrastructure & Data Strategy**
+  - Scaling data-intensive applications using **AWS (S3, SQS)**, **PostgreSQL**, and **Elasticsearch**.
+  - Containerization and orchestration with **Docker**, ensuring seamless environment parity and deployment.
 
 ---
 
-### Recognition
-- **Runner-Up — Mozaiq.ai GenAI Hackathon (2025)**
-- **Extraordinary Performance Award — TCS (2019)**
-- **Published Researcher**  
-  *Predictive Modeling using Regression and Classification* — IJRAR (2019)
+### Recognition & Impact
+- **Runner-Up — Mozaiq.ai GenAI Hackathon (2025):** Engineered a **RAG-based Knowledge Orchestrator** to unify fragmented docs and automate project-context mapping.
+- **Published Researcher (IJRAR):** Foundational research in Predictive Modeling and High-Precision Classification.
+- **Legacy Excellence (TCS):** Recognized for delivering high-concurrency distributed systems at scale.
+
 
 ---
 
