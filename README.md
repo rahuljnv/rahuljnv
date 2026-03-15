@@ -11,27 +11,22 @@
 ---
 
 ## What I Do
-I don't just **call tools** or write **AI wrappers**; I build sustainable systems by solving for the *Why* before the *How*, ensuring every line of code serves a long-term business objective.
+Build sustainable systems by solving for *Why* before *How*, ensuring every line of code serves a long-term business objective.
 
 ---
 
 ## Expertise
 
-* **Production-Grade Generative AI & Orchestration**
-  - Architecting advanced **RAG pipelines** and **Agentic Workflows** using **CrewAI** and **LangChain** for autonomous task execution.
-  - Implementing **Model Context Protocol (MCP)** and multi-modal LLM integration via **Amazon Bedrock**.
+* **GenAI & Agentic Systems**
+  - **Orchestration**: CrewAI, LangGraph, LangChain.
+  - **LLM Ops**: Model Context Protocol (MCP), Amazon Bedrock, Context Engineering.
+  - **RAG**: Advanced retrieval pipelines with Vector DBs and Reranking.
  
-* **Applied ML & Deep Learning Foundations**
-  - End-to-end implementation of **Predictive Systems** (Forecasting, Risk Scoring) built on solid **NLP** and **Deep Learning** foundations.
-  - Expert in the **Model Lifecycle (MLflow)**, from **PyTorch** experimentation to robust production monitoring and ROI tracking.
-
-* **Core Systems & Distributed Architecture**
-  - Designing high-concurrency backends using **Python (FastAPI, Django)** and **Event-Driven Architectures**.
-  - Orchestrating complex asynchronous workflows with **Celery, RabbitMQ, and Redis** for resilient, distributed processing.
- 
-* **Cloud Infrastructure & Data Strategy**
-  - Scaling data-intensive applications using **AWS (S3, SQS)**, **PostgreSQL**, and **Elasticsearch**.
-  - Containerization and orchestration with **Docker**, ensuring seamless environment parity and deployment.
+* **Applied ML & Backend**
+  - **Models**: PyTorch, NLP, Predictive Forecasting (Demand/Risk).
+  - **Engines**: Distributed systems with Python (FastAPI, Django).
+  - **Infrastructure**: Event-driven architecture (Celery, RabbitMQ, Redis).
+  - **Data/Cloud**: AWS (S3, SQS), PostgreSQL, Elasticsearch, Docker.
 
 ---
 
