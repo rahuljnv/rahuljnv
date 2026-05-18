@@ -1,8 +1,8 @@
 <div align="center">
 
-# Senior AI Solutions Architect | Engineering Strategy & Tradeoffs
+# Senior Software Engineer | Applied AI Systems | Backend Architecture
 
-**Architecting High-Scale Intelligence Systems, Where Reliability Meets ROI.**
+**Building intelligent systems where backend reliability meets applied AI.**
 
 [![Profile views](https://komarev.com/ghpvc/?username=rahuljnv&color=blue)](https://github.com/rahuljnv)
 
@@ -11,35 +11,45 @@
 ---
 
 ## What I Do
-Build sustainable systems by solving for *Why* before *How*, ensuring every line of code serves a long-term business objective.
+
+I build backend systems and intelligent workflows across distributed systems, document intelligence, and operational automation.
+
+My recent focus has been on **Applied AI systems** — combining deterministic systems with GenAI where ambiguity exists, while optimizing for reliability, maintainability, and real business outcomes.
 
 ---
 
-## Expertise
+## Technical Areas
 
-* **GenAI & Agentic Systems**
-  - **Orchestration**: CrewAI, LangGraph, LangChain.
-  - **LLM Ops**: Model Context Protocol (MCP), Amazon Bedrock, Context Engineering.
-  - **RAG**: Advanced retrieval pipelines with Vector DBs and Reranking.
- 
-* **Applied ML & Backend**
-  - **Models**: PyTorch, NLP, Predictive Forecasting (Demand/Risk).
-  - **Engines**: Distributed systems with Python (FastAPI, Django).
-  - **Infrastructure**: Event-driven architecture (Celery, RabbitMQ, Redis).
-  - **Data/Cloud**: AWS (S3, SQS), PostgreSQL, Elasticsearch, Docker.
+### Applied AI & Intelligent Systems
+- **Agentic Workflows**: LangGraph, LangChain *(currently exploring)*  
+- **AI Systems**: Context Engineering, RAG, Embeddings, Amazon Bedrock  
+- **ML Systems**: NLP, Predictive Modeling, Time Series Forecasting
+
+### Backend & Distributed Systems
+- **Backend**: Python, Django, FastAPI  
+- **Distributed Systems**: Celery, RabbitMQ, Redis, Event-Driven Architecture  
+- **Data & Infra**: PostgreSQL, Elasticsearch, Docker, AWS (S3, SQS)
 
 ---
 
-### Recognition & Impact
-- **Runner-Up — Mozaiq.ai GenAI Hackathon (2025):** Engineered a **RAG-based Knowledge Orchestrator** to unify fragmented docs and automate project-context mapping.
-- **Published Researcher (IJRAR):** Foundational research in Predictive Modeling and High-Precision Classification.
-- **Legacy Excellence (TCS):** Recognized for delivering high-concurrency distributed systems at scale.
+## Selected Work
 
+### Halo — Agentic Workflow Orchestration for AI-Augmented SDLC *(WIP)*
+
+Designing a supervised orchestration system for engineering workflows with **intent-based routing, isolated execution contexts, and human-in-the-loop quality gates** for AI-assisted software development.
+
+---
+
+## Recognition
+
+- **Runner-Up — Mozaiq.ai GenAI Hackathon (2025):** Built a GenAI-assisted knowledge system to improve onboarding and project context discovery.  
+- **Published Research (IJRAR, 2019):** Predictive modeling using regression and classification techniques.  
+- **Extraordinary Performance Award — TCS:** Recognized for strong engineering impact and delivery excellence.
 
 ---
 
 <div align="center">
 
-*I enjoy working on problems where scale, correctness, and intelligence matter.*
+*I enjoy solving problems where scale, correctness, and intelligence intersect.*
 
 </div>
