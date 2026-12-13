@@ -1,4 +1,9 @@
+<div align="center">
 # Rahul Mishra
+  
+[![Profile views](https://komarev.com/ghpvc/?username=rahuljnv&color=blue)](https://github.com/rahuljnv)
+
+</div>
 
 I build AI systems for places where mistakes are expensive.
 
