@@ -1,5 +1,5 @@
 <div align="center">
-# Rahul Mishra
+Rahul Mishra
   
 [![Profile views](https://komarev.com/ghpvc/?username=rahuljnv&color=blue)](https://github.com/rahuljnv)
 
